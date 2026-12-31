@@ -1,0 +1,7 @@
+{
+  "name": "com.surfacecollision.bridge",
+  "version": "0.1.0",
+  "displayName": "Surface Collision",
+  "description": "Unity mesh sampling, real-time contact solving, and local offset writeback.",
+  "unity": "2020.3"
+}

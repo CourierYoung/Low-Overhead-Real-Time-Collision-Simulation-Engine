@@ -1,0 +1,43 @@
+# Local builds and IDE files
+/build*/
+/out/
+/.vs/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+*.user
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+*.log
+/Testing/
+
+# Host runtime outputs
+**/Intermediate/
+**/Binaries/
+**/Library/
+**/Temp/
+
+# Local notes, drafts and historical patches
+/openspec/
+/docs/*.md
+!/docs/README.md
+/INTRODUCTION.md
+*.local.md
+/experimental/*.patch
+
+# Local workspace and credentials
+/.codex/
+/.codex-attachments/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
